@@ -1,0 +1,20 @@
+{
+  "itemGroup.callofsilence": "打破沉寂",
+  "itemGroup.callofsilence.main": "打破沉寂",
+  "item.callofsilence.silence_amulet": "沉寂护符",
+  "item.callofsilence.silence_notebook": "沉寂手札",
+  "item.callofsilence.memory_candle": "记忆之烛",
+  "callofsilence.configuration.title": "打破沉寂配置",
+  "callofsilence.configuration.section.callofsilence.common.toml": "通用配置",
+  "callofsilence.configuration.section.callofsilence.common.toml.title": "通用配置",
+  "callofsilence.configuration.whisperRange": "低语触发范围",
+  "callofsilence.configuration.whisperRange.tooltip": "亡灵进入此范围后会触发低语提示。",
+  "callofsilence.configuration.whisperIntervalTicks": "低语触发间隔（刻）",
+  "callofsilence.configuration.whisperIntervalTicks.tooltip": "同一玩家两次低语提示之间的最短间隔。",
+  "callofsilence.configuration.peaceRadius": "安息结界半径",
+  "callofsilence.configuration.peaceRadius.tooltip": "安魂仪式完成后生成的和平区域半径。",
+  "callofsilence.configuration.subtitleOnly": "仅使用字幕提示",
+  "callofsilence.configuration.subtitleOnly.tooltip": "开启后仅显示字幕提示，不在聊天栏额外输出线索。",
+  "callofsilence.system.ritual_complete": "安魂仪式已完成。",
+  "callofsilence.system.clue_added": "你听见了新的线索。"
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "clue": "ZOMBIE",
+    "entity": "minecraft:zombie",
+    "condition": "night",
+    "text": "腐朽的脚步在黑暗里回响。"
+  },
+  {
+    "clue": "SKELETON",
+    "entity": "minecraft:skeleton",
+    "condition": "targeting_player",
+    "text": "空洞的目光穿透夜色。"
+  },
+  {
+    "clue": "WITHER_SKELETON",
+    "entity": "minecraft:wither_skeleton",
+    "condition": "nether",
+    "text": "焦黑的余烬低语着旧战场。"
+  },
+  {
+    "clue": "ZOMBIE_VILLAGER",
+    "entity": "minecraft:zombie_villager",
+    "condition": "nearby",
+    "text": "被遗忘的名字仍在喉间挣扎。"
+  }
+]

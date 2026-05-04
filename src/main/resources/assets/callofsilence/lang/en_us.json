@@ -1,0 +1,21 @@
+{
+  "itemGroup.callofsilence": "Call of Silence",
+  "itemGroup.callofsilence.main": "Call of Silence",
+  "item.callofsilence.silence_amulet": "Silence Amulet",
+  "item.callofsilence.silence_notebook": "Silence Notebook",
+  "item.callofsilence.memory_candle": "Memory Candle",
+
+  "callofsilence.configuration.title": "Call of Silence Configs",
+  "callofsilence.configuration.section.callofsilence.common.toml": "Call of Silence Configs",
+  "callofsilence.configuration.section.callofsilence.common.toml.title": "Call of Silence Configs",
+  "callofsilence.configuration.whisperRange": "Whisper Range",
+  "callofsilence.configuration.whisperRange.tooltip": "Distance in blocks where undead whispers can trigger.",
+  "callofsilence.configuration.whisperIntervalTicks": "Whisper Interval (Ticks)",
+  "callofsilence.configuration.whisperIntervalTicks.tooltip": "Minimum ticks between two whisper hints for the same player.",
+  "callofsilence.configuration.peaceRadius": "Peace Radius",
+  "callofsilence.configuration.peaceRadius.tooltip": "Radius of the peace zone created after ritual completion.",
+  "callofsilence.configuration.subtitleOnly": "Subtitle Only Hints",
+  "callofsilence.configuration.subtitleOnly.tooltip": "When enabled, ritual and clue hints are shown as subtitles only.",
+  "callofsilence.system.ritual_complete": "The ritual is complete.",
+  "callofsilence.system.clue_added": "A new clue has been added."
+}

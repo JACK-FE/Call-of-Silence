@@ -1,0 +1,10 @@
+{
+  "chapter": "undead",
+  "clues": [
+    "zombie",
+    "skeleton",
+    "wither_skeleton",
+    "zombie_villager"
+  ],
+  "final_hint": "四道亡灵线索已交汇，亡灵在呼唤自己的名字。"
+}
